@@ -1,4 +1,4 @@
-# Lovys Web Checks
+# Web Checks
 
 <p align="center">
   <strong>A focused Playwright suite for checking Lovys pages, navigation, and key user journeys.</strong>
