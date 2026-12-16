@@ -4,7 +4,7 @@
   <strong>A focused Playwright suite for checking Lovys pages, navigation, and key user journeys.</strong>
 </p>
 
-This project uses Playwright Test to verify the English-language Lovys website, from page content and FAQs to product links and quote flows.
+This project uses Playwright Test to verify Lovys website, from page content and FAQs to product links and quote flows.
 
 ## About the project
 
